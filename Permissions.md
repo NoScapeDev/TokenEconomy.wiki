@@ -1,4 +1,4 @@
-single permissions:
+**single permissions:**
 * te.balance - /tbal
 * te.balance.other - /tbal <player>
 * te.baltop - /tbaltop
@@ -8,6 +8,6 @@ single permissions:
 * te.stats - /tstats
 * te.admin - /tadmin
 
-grouped permissions:
+**grouped permissions:**
 * te.player - access to all default player commands.
 * te.admin - access to all admin permissions.
