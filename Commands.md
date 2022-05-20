@@ -1,4 +1,4 @@
-_**Token Commands** all start with **/t<word>** _
+**Token Commands** all start with **/t(word)**
 ***
 
 **/tpay**
