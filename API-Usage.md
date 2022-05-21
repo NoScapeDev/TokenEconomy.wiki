@@ -15,7 +15,7 @@
         </dependency>
     <dependencies>
 
-Version can be found on the latest releases [here](https://github.com/NoScapeDev/TokenEconomy/releases) and use the package title version example `1.2.7`
+Version can be found on the latest releases [here](https://github.com/NoScapeDev/TokenEconomy/releases) and use the release title version example `1.2.7`
 ***
 
 ## How to access the api class?
