@@ -20,6 +20,7 @@
 ## How to access the api class?
 
 **1.** You will need to get an instance to check if it's enabled and to access the class.
+
 `private final TokensEconomy api = (TokensEconomy) Bukkit.getPluginManager().getPlugin("TokensEconomy");`
 
 **2.** now you can access the api with:
