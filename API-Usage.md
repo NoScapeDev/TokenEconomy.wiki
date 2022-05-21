@@ -11,10 +11,11 @@
         <dependency>
             <groupId>com.github.NoScapeDev</groupId>
             <artifactId>TokenEconomy</artifactId>
-            <version>1.2.7</version>
+            <version>VERSION HERE</version>
         </dependency>
     <dependencies>
 
+Version can be found on the latest package [here](https://github.com/NoScapeDev/TokenEconomy/releases) and use the package title version example `1.2.7`
 ***
 
 ## How to access the api class?
