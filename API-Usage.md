@@ -24,7 +24,9 @@
 `private final TokensEconomy api = (TokensEconomy) Bukkit.getPluginManager().getPlugin("TokensEconomy");`
 
 **2.** now you can access the api with:
+
 `api#tokenAPI `
+
 `Example: api.tokenAPI.addTokens(OfflinePlayer..., 100);`
 
 **3.** Make sure you set TokenEconomy either soft-depend or depend:
