@@ -26,9 +26,9 @@ Version can be found on the latest releases [here](https://github.com/NoScapeDev
 
 **2.** now you can access the api with:
 
-`api#tokenAPI `
+`api#getTokenAPI() `
 
-`Example: api.tokenAPI.addTokens(OfflinePlayer..., 100);`
+`Example: api.getTokenAPI().addTokens(OfflinePlayer..., 100);`
 
 **3.** Make sure you set TokenEconomy either soft-depend or depend:
 
